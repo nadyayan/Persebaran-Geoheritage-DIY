@@ -1,0 +1,1 @@
+var json_Malioboro_20 = {"type":"FeatureCollection","name":"Malioboro_20","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"Longitude":110.36572,"Latitude":-7.7936},"geometry":{"type":"Point","coordinates":[110.365719,-7.793595992]}}]}
